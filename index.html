@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Website | Tailwind Edition</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind Config (optional styling tweaks) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2563eb',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-sans text-gray-800">
+
+  <!-- Navigation -->
+  <nav class="bg-gray-900 text-white sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <h1 class="text-xl font-bold tracking-wide">LLOYDIE</h1>
+
+      <ul class="hidden md:flex space-x-8">
+        <li><a href="#hero" class="hover:text-primary transition">Home</a></li>
+        <li><a href="#articles" class="hover:text-primary transition">Blog</a></li>
+        <li><a href="#contact" class="hover:text-primary transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <!-- Hero Section with Background Image -->
+<header id="hero"
+        class="min-h-screen flex items-center justify-center text-center px-6 bg-cover bg-center bg-no-repeat relative"
+        style="background-image: url('CSU.jpg');">
+  
+  <!-- Optional overlay to make text readable -->
+  <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+  <div class="relative z-10 text-white">
+    <h2 class="text-4xl md:text-6xl font-bold mb-4">
+      Hello, I'm John Lloyd
+    </h2>
+    <p class="text-lg md:text-xl mb-6 max-w-2xl mx-auto">
+      Sharing my college journey as a student of Caraga State University (CSU)
+    </p>
+    <a href="#articles"
+       class="inline-block bg-primary text-white px-8 py-3 rounded-lg font-medium hover:bg-blue-700 transition">
+      View My Work
+    </a>
+  </div>
+</header>
+
+  <!-- Articles Section -->
+  <section id="articles" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-12">
+        My Articles
+      </h3>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Article 1 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+          <img src="Thesis.jpg" alt="Thesis" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h4 class="font-bold text-lg mb-2">MY THESIS JOURNEY</h4>
+            <p class="text-gray-600 text-sm mb-4">
+              The Web-Based Request Management System is our thesis project that allows
+              clients to submit service requests online while enabling staff to efficiently
+              manage, track, and document each request in a centralized platform.
+            </p>
+            <a href="article1.html"
+               class="text-primary font-medium text-sm hover:underline">
+              Read Article →
+            </a>
+          </div>
+        </div>
+
+        <!-- Article 2 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+          <img src="OJT.jpg" alt="OJT" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h4 class="font-bold text-lg mb-2">MY OJT JOURNEY</h4>
+            <p class="text-gray-600 text-sm mb-4">
+              MARVEL Technologies is our OJT project that develops a VR-based training system
+              simulating real-world core drilling operations and maintenance at the CHCI office.
+            </p>
+            <a href="article2.html"
+               class="text-primary font-medium text-sm hover:underline">
+              Read Article →
+            </a>
+          </div>
+        </div>
+
+        <!-- Article 3 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+          <img src="Project.png" alt="Project" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h4 class="font-bold text-lg mb-2">MY LATEST PROJECT</h4>
+            <p class="text-gray-600 text-sm mb-4">
+              This e-commerce web application allows users to browse and shop curated
+              fashion essentials with a responsive design and basic cart functionality.
+            </p>
+            <a href="article3.html"
+               class="text-primary font-medium text-sm hover:underline">
+              Read Article →
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-gray-900 text-gray-300 py-6 text-center">
+    <p class="text-sm">
+      © 2026 John Lloyd Bolido. All rights reserved.
+    </p>
+  </footer>
+
+</body>
+</html>

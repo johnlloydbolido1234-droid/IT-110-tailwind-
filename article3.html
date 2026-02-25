@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Latest Project</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Colors -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#4a90e2',
+            darkaccent: '#2c3e50',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- Navigation -->
+  <nav class="bg-gray-900 text-white">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold tracking-wide">
+        LLOYDIE
+      </a>
+      <a href="index.html"
+         class="text-sm border border-white px-4 py-1 rounded hover:bg-white hover:text-gray-900 transition">
+        Back to Home
+      </a>
+    </div>
+  </nav>
+
+  <!-- Article Content -->
+  <article class="max-w-3xl mx-auto px-6 py-12 bg-white mt-10 rounded-lg shadow-md">
+
+    <img src="Project.png"
+         alt="Project Image"
+         class="w-full h-64 object-cover rounded mb-6">
+
+    <h1 class="text-3xl md:text-4xl font-bold mb-2">
+      MY LATEST PROJECT
+    </h1>
+
+    <p class="text-gray-500 text-sm mb-4">
+      Published on February 20, 2026
+    </p>
+
+    <hr class="mb-6">
+
+    <p class="leading-relaxed mb-6">
+      This project is a modern e-commerce web application that showcases a fully functioning
+      online shopping experience, allowing users to browse products, view detailed information,
+      add items to a cart, and interact with a user-friendly interface. Built as a web-based
+      storefront, it demonstrates key e-commerce principles such as intuitive navigation,
+      responsive design, and seamless product discovery typical of online retail platforms.
+    </p>
+
+    <p class="leading-relaxed mb-10">
+      Working on this project helped me strengthen my skills in web development, UI/UX design,
+      and frontend deployment. I learned how to structure digital storefronts to be visually
+      engaging and functional, ensure smooth interactions across devices, and deploy a live
+      application using modern tools. This experience deepened my understanding of how online
+      commerce works in practice.
+    </p>
+
+    <!-- Back Button -->
+    <a href="index.html"
+       class="inline-block bg-primary text-white px-6 py-3 rounded-lg
+              hover:bg-darkaccent transition">
+      ← Back to Articles
+    </a>
+
+  </article>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 text-center py-6 mt-16">
+    <p class="text-sm">
+      © 2026 John Lloyd Bolido. All rights reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
